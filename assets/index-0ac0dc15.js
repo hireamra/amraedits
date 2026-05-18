@@ -69262,7 +69262,7 @@ const Sz = (n, e, t = 0) => {
   Dte = [
     {
       id: 1,
-      title: "",
+      title: "Amra Edits — YouTube Video 1",
       url: "https://www.youtube.com/embed/yqRFA9wq4qM?rel=0",
 
       aspect: "16:9",
@@ -69270,19 +69270,19 @@ const Sz = (n, e, t = 0) => {
 
     {
       id: 2,
-      title: "",
+      title: "Amra Edits — YouTube Video 2",
       url: "https://www.youtube.com/embed/RkSeFmiq-wI?rel=0",
       aspect: "16:9",
     },
     {
       id: 3,
-      title: "",
+      title: "Amra Edits — YouTube Video 3",
       url: "https://www.youtube.com/embed/jaP1zkkaByw?rel=0",
       aspect: "16:9",
     },
     {
       id: 4,
-      title: "",
+      title: "Amra Edits — YouTube Video 4",
       url: "https://www.youtube.com/embed/gDtknyX2p1w?rel=0",
       aspect: "16:9",
     },
@@ -69290,19 +69290,19 @@ const Sz = (n, e, t = 0) => {
   Lte = [
     {
       id: 1,
-      title: "",
+      title: "Amra Edits — Reel 1",
       url: "https://www.youtube.com/embed/Hjmz4GveJ6g",
       aspect: "9:16",
     },
     {
       id: 2,
-      title: "",
+      title: "Amra Edits — Reel 2",
       url: "https://www.youtube.com/embed/7MF38ZOQJ4s",
       aspect: "9:16",
     },
     {
       id: 3,
-      title: "",
+      title: "Amra Edits — Reel 3",
       url: "https://www.youtube.com/embed/Y_LDN_r4drg",
       aspect: "9:16",
     },
@@ -69598,13 +69598,13 @@ const wz = (n, e, t = {}) =>
           ).then(
             () => {
               r(!1),
-                alert("Thank you. I will get back to you as soon as possible."),
+                (()=>{const _t=document.createElement("div");_t.setAttribute("style","position:fixed;bottom:2rem;right:2rem;background:#915EFF;color:#fff;padding:1rem 1.5rem;border-radius:12px;z-index:9999;font-family:Poppins,sans-serif;font-size:14px;box-shadow:0 4px 24px rgba(145,94,255,0.45);opacity:0;transition:opacity 0.3s");_t.textContent="Thank you! I’ll get back to you as soon as possible.";document.body.appendChild(_t);requestAnimationFrame(()=>{_t.style.opacity="1"});setTimeout(()=>{_t.style.opacity="0";setTimeout(()=>_t.remove(),300)},5e3)})(),
                 t({ name: "", email: "", message: "" });
             },
             (l) => {
               r(!1),
                 console.error(l),
-                alert("Ahh, something went wrong. Please try again.");
+                (()=>{const _t=document.createElement("div");_t.setAttribute("style","position:fixed;bottom:2rem;right:2rem;background:#e53e3e;color:#fff;padding:1rem 1.5rem;border-radius:12px;z-index:9999;font-family:Poppins,sans-serif;font-size:14px;box-shadow:0 4px 24px rgba(229,62,62,0.45);opacity:0;transition:opacity 0.3s");_t.textContent="Something went wrong. Please try again.";document.body.appendChild(_t);requestAnimationFrame(()=>{_t.style.opacity="1"});setTimeout(()=>{_t.style.opacity="0";setTimeout(()=>_t.remove(),300)},5e3)})();
             }
           );
       };
